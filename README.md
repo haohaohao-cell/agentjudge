@@ -8,7 +8,6 @@
 [![Dependencies](https://img.shields.io/badge/runtime%20dependencies-0-brightgreen)](pyproject.toml)
 [![Tests](https://img.shields.io/badge/tests-195%20passed-brightgreen)](tests/)
 
-> 徽章与链接按 `haohaohao-cell/agentjudge` 预置；若仓库名不同，全局替换即可。首次推送并跑通 CI 后徽章自动生效。
 
 ![复核工作台](docs/screenshot.png)
 
@@ -75,7 +74,7 @@ python -m venv .venv && . .venv/bin/activate   # Windows: .venv\Scripts\activate
 pip install -e .
 agentjudge doctor
 ```
-
+> 分步说明（含预期输出与报错排查）见 [docs/quickstart.md](docs/quickstart.md)。
 ---
 
 ## 实测结果
